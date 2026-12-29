@@ -1,0 +1,16 @@
+TA KYTKA – návod
+
+1) Spuštění: rozbalte ZIP a otevřete index.html. Na hosting nahrajte celý obsah složky.
+2) Údaje: assets/js/config.js (e-mail, telefon, IČO, adresa, sítě, formuláře, analytika).
+3) Formuláře: odesílá je služba FormSubmit na taborska.kate@gmail.com.
+   Po spuštění pošlete zkušební poptávku, otevřete aktivační e-mail od FormSubmit (i ve spamu)
+   a klikněte na potvrzení. Teprve potom chodí zprávy.
+4) Novinky: formEndpoint přihlášku jen doručí; rozesílku řešte v e-mailové službě.
+5) Před spuštěním doplňte žlutě zvýrazněná místa v právních dokumentech a nechte je
+   zkontrolovat právníkem – jde o vzor, ne o právní radu.
+6) Fotky jsou vyříznuté ze snímků Instagramu. Pro nejlepší kvalitu je nahraďte originály
+   se stejnými názvy v assets/img/. Facebook doplňte v config.js.
+7) Ověřte otázky a popisy služeb – texty jsem navrhl, musí odpovídat skutečnosti.
+8) GitHub: obsah ZIPu nahrajte do kořene repozitáře, zapněte Settings > Pages
+   (branch main, /root) a zkontrolujte doménu www.takytka.cz.
+Písmo Crimson Text (SIL Open Font License) je uložené přímo na webu.
